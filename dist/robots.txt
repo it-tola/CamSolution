@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://camsolution.vercel.app/sitemap.xml
