@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="200" viewBox="0 0 240 200" fill="none">
+  <title>Fishing shop POS sticker</title>
+  <desc>A sticker-style point-of-sale terminal with a payment card and fish.</desc>
+  <path d="M54 68c8-25 34-38 58-27 17-19 47-14 57 8 23 0 38 22 31 44 14 18 6 44-15 53-8 23-36 31-55 16-21 13-47 5-55-17-24-2-38-26-27-48-13-7-13-22 0-29 2 0 4 0 6 0Z" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M54 68c8-25 34-38 58-27 17-19 47-14 57 8 23 0 38 22 31 44 14 18 6 44-15 53-8 23-36 31-55 16-21 13-47 5-55-17-24-2-38-26-27-48-13-7-13-22 0-29 2 0 4 0 6 0Z" stroke="#D7B49D" stroke-width="2"/>
+  <g transform="rotate(-5 106 103)">
+    <rect x="71" y="50" width="70" height="92" rx="12" fill="#FFF8EF" stroke="#fff" stroke-width="10"/>
+    <rect x="71" y="50" width="70" height="92" rx="12" stroke="#D18453" stroke-width="3"/>
+    <rect x="83" y="65" width="46" height="30" rx="5" fill="#F3D0B3"/>
+    <path d="M89 82c9-11 20-11 29 0-9 11-20 11-29 0Z" fill="#739174" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m89 82-8-6v12l8-6Zm29 0 7-5m-7 5 7 5" stroke="#739174" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="83" y="105" width="46" height="7" rx="3.5" fill="#E9D7C6"/>
+    <rect x="91" y="120" width="30" height="5" rx="2.5" fill="#F4C982"/>
+  </g>
+  <rect x="143" y="105" width="42" height="29" rx="6" fill="#F5822C" stroke="#fff" stroke-width="7"/>
+  <path d="M150 114h28m-21 10h8" stroke="#FFF8EF" stroke-width="3" stroke-linecap="round"/>
+  <path d="m183 54 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#F4C982" stroke="#fff" stroke-width="3"/>
+</svg>

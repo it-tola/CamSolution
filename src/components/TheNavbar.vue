@@ -1,70 +1,49 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 
-interface NavLink {
-  label: string
-  href: string
-  active?: boolean
-}
-
-const links: NavLink[] = [
-  { label: 'Services', href: '#services' },
-  { label: 'Portfolio', href: '#portfolio' },
-  { label: 'Technologies', href: '#technologies' },
-  { label: 'Pricing', href: '#pricing', active: true },
-  { label: 'About', href: '#about' },
-  { label: 'Blog', href: '#blog' },
-]
-
+const props = defineProps<{ projectPage?: boolean }>()
 const mobileOpen = ref(false)
+const links = [
+  { label: 'Services', href: '#services' },
+  { label: 'Selected work', href: '#portfolio' },
+  { label: 'Approach', href: '#process' },
+  { label: 'About', href: '#about' },
+]
+const navHref = (href: string) => props.projectPage ? `/${href}` : href
 </script>
 
 <template>
-  <header class="sticky top-0 z-50 border-b border-white/[0.06] bg-base-900/80 backdrop-blur-md">
-    <nav class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-      <a href="#" class="text-sm font-extrabold tracking-widest text-white">
-        Cam<span class="text-accent-blue">Solution</span>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Main navigation">
+      <a :href="navHref('#top')" class="brand" aria-label="CamSolution home">
+        <img class="brand-mark" src="/images/camsolution-mark.svg" alt="" aria-hidden="true" width="36" height="36" />
+        <span class="brand-name">CamSolution</span>
       </a>
-
-      <ul class="hidden items-center gap-8 md:flex">
-        <li v-for="link in links" :key="link.label">
-          <a
-            :href="link.href"
-            class="text-sm font-medium transition-colors"
-            :class="link.active ? 'text-white' : 'text-slate-400 hover:text-white'"
-          >
-            {{ link.label }}
-          </a>
-        </li>
+      <ul class="nav-links">
+        <li v-for="link in links" :key="link.label"><a :href="navHref(link.href)">{{ link.label }}</a></li>
       </ul>
-
-      <div class="hidden items-center gap-6 md:flex">
-        <a href="#contact" class="text-sm font-medium text-slate-400 hover:text-white">Contact</a>
-        <a href="#start" class="btn-primary !px-5 !py-2.5 text-xs">Get Started</a>
+      <div class="nav-actions">
+        <a :href="navHref('#contact')" class="nav-contact">Get in touch</a>
+        <a :href="navHref('#start')" class="btn-primary nav-cta">Discuss a project <span aria-hidden="true">↗</span></a>
       </div>
-
       <button
-        class="text-white md:hidden"
-        aria-label="Toggle menu"
+        class="menu-toggle"
+        type="button"
+        :aria-expanded="mobileOpen"
+        aria-controls="mobile-navigation"
+        :aria-label="mobileOpen ? 'Close navigation menu' : 'Open navigation menu'"
         @click="mobileOpen = !mobileOpen"
       >
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-          <path v-if="!mobileOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-          <path v-else stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path v-if="!mobileOpen" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          <path v-else stroke-linecap="round" d="m6 6 12 12M18 6 6 18" />
         </svg>
       </button>
     </nav>
-
-    <div v-if="mobileOpen" class="border-t border-white/[0.06] bg-base-900 px-6 py-4 md:hidden">
-      <ul class="flex flex-col gap-4">
-        <li v-for="link in links" :key="link.label">
-          <a :href="link.href" class="text-sm font-medium text-slate-300" @click="mobileOpen = false">
-            {{ link.label }}
-          </a>
-        </li>
-        <li><a href="#contact" class="text-sm font-medium text-slate-300">Contact</a></li>
-      </ul>
-      <a href="#start" class="btn-primary mt-4 w-full !py-2.5 text-xs">Get Started</a>
+    <div v-if="mobileOpen" id="mobile-navigation" class="mobile-menu">
+      <a v-for="link in links" :key="link.label" :href="navHref(link.href)" @click="mobileOpen = false">{{ link.label }}</a>
+      <a :href="navHref('#contact')" @click="mobileOpen = false">Get in touch</a>
+      <a :href="navHref('#start')" class="btn-primary" @click="mobileOpen = false">Discuss a project ↗</a>
     </div>
   </header>
 </template>

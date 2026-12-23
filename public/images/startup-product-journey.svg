@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" fill="none">
+  <title>From idea to launch</title>
+  <desc>A warm, modern illustration of a product journey: an idea becomes a designed, built, and launched digital product.</desc>
+  <defs>
+    <linearGradient id="screen" x1="144" y1="110" x2="500" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFEFC"/>
+      <stop offset="1" stop-color="#FFF8EF"/>
+    </linearGradient>
+    <linearGradient id="orange" x1="430" y1="130" x2="560" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFA45F"/>
+      <stop offset="1" stop-color="#F5822C"/>
+    </linearGradient>
+    <filter id="shadow" x="48" y="58" width="546" height="385" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="13"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.35 0 0 0 0 0.23 0 0 0 0 0.13 0 0 0 0.12 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+  </defs>
+
+  <path d="M92 272c-31-59-5-147 61-184 61-34 119 2 194-26 72-26 122-33 181 8 68 48 81 146 48 217-34 74-110 112-225 119-110 7-221-38-259-134Z" fill="#FFF0E1"/>
+  <circle cx="92" cy="112" r="3" fill="#F5822C" opacity=".55"/>
+  <circle cx="554" cy="100" r="4" fill="#F5822C" opacity=".35"/>
+  <circle cx="570" cy="400" r="3" fill="#F5822C" opacity=".5"/>
+  <circle cx="76" cy="382" r="4" fill="#F5822C" opacity=".35"/>
+
+  <path d="M112 227c-15-47 10-98 57-121m333-18c50 17 81 61 85 107m-25 98c-5 40-27 71-63 88" stroke="#ECA06D" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 9" opacity=".65"/>
+
+  <g filter="url(#shadow)">
+    <rect x="104" y="86" width="432" height="292" rx="18" fill="#302B27"/>
+    <rect x="115" y="97" width="410" height="270" rx="10" fill="url(#screen)"/>
+    <path d="M115 131h410" stroke="#EFE7DE"/>
+    <circle cx="132" cy="114" r="3.3" fill="#E8A48B"/>
+    <circle cx="144" cy="114" r="3.3" fill="#EACB8D"/>
+    <circle cx="156" cy="114" r="3.3" fill="#9DBB91"/>
+    <rect x="392" y="106" width="116" height="16" rx="8" fill="#F4EEE7"/>
+    <text x="450" y="117" fill="#90877E" font-family="Arial, sans-serif" font-size="7" text-anchor="middle">YOUR PRODUCT WORKSPACE</text>
+
+    <text x="145" y="158" fill="#B56B3D" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.3">A GOOD IDEA DESERVES A GOOD PLAN</text>
+    <text x="145" y="190" fill="#302B27" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-1">From first thought</text>
+    <text x="145" y="218" fill="#F5822C" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-1">to something real.</text>
+    <text x="145" y="239" fill="#81776E" font-family="Arial, sans-serif" font-size="9">A clear, collaborative path to your first release.</text>
+
+    <path d="M166 284h318" stroke="#E9D8C8" stroke-width="2"/>
+    <path d="M184 284h92m9 0h83m8 0h91" stroke="#F5822C" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="166" cy="284" r="15" fill="#FFF0E1"/>
+    <circle cx="166" cy="284" r="7" fill="#F5822C"/>
+    <circle cx="285" cy="284" r="15" fill="#FFF0E1"/>
+    <circle cx="285" cy="284" r="7" fill="#F5822C"/>
+    <circle cx="384" cy="284" r="15" fill="#FFF0E1"/>
+    <circle cx="384" cy="284" r="7" fill="#F5822C"/>
+    <circle cx="499" cy="284" r="15" fill="#F5822C"/>
+
+    <path d="m160 284 4 4 8-9" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m279 284 4 4 8-9m-6-3v-3m0 12v3" stroke="#F5822C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m378 284 4 4 8-9" stroke="#F5822C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m495 284 4 4 8-9" stroke="white" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="166" y="314" fill="#5D554E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle" letter-spacing=".5">DISCOVER</text>
+    <text x="285" y="314" fill="#5D554E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle" letter-spacing=".5">DESIGN</text>
+    <text x="384" y="314" fill="#5D554E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle" letter-spacing=".5">BUILD</text>
+    <text x="499" y="314" fill="#5D554E" font-family="Arial, sans-serif" font-size="7" font-weight="700" text-anchor="middle" letter-spacing=".5">LAUNCH</text>
+
+    <rect x="145" y="335" width="80" height="5" rx="2.5" fill="#F1E8DE"/>
+    <rect x="145" y="335" width="49" height="5" rx="2.5" fill="#F7B27E"/>
+    <rect x="234" y="335" width="56" height="5" rx="2.5" fill="#F1E8DE"/>
+    <rect x="299" y="335" width="92" height="5" rx="2.5" fill="#F1E8DE"/>
+    <rect x="400" y="335" width="93" height="5" rx="2.5" fill="#F1E8DE"/>
+  </g>
+
+  <path d="m77 379 27-16h432l27 16c3 2 2 7-3 8-84 18-390 18-478 0-5-1-8-5-5-8Z" fill="#D9D3CA"/>
+  <path d="M238 378h164l12 6H225l13-6Z" fill="#C5BEB4"/>
+  <path d="M282 385h76" stroke="#B8AFA4" stroke-width="2" stroke-linecap="round"/>
+
+  <g>
+    <rect x="27" y="181" width="112" height="70" rx="13" fill="white"/>
+    <circle cx="53" cy="216" r="16" fill="#FFF0E1"/>
+    <path d="M53 207a7 7 0 0 0-4 13c1 1 2 3 2 4h5c0-1 1-3 2-4a7 7 0 0 0-5-13Z" stroke="#F5822C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M51 227h4m-3 3h2m-1-27v-3m-10 5-2-2m24 0-2 2" stroke="#F5822C" stroke-width="1.5" stroke-linecap="round"/>
+    <text x="78" y="211" fill="#A17756" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing=".6">START WITH</text>
+    <text x="78" y="225" fill="#302B27" font-family="Arial, sans-serif" font-size="10" font-weight="700">A good idea</text>
+  </g>
+
+  <g>
+    <rect x="469" y="343" width="141" height="68" rx="13" fill="white"/>
+    <circle cx="495" cy="377" r="16" fill="#FFF0E1"/>
+    <path d="M490 380c4-11 13-13 13-13s-1 10-12 14l-1-1Z" fill="url(#orange)"/>
+    <path d="m490 381-4 5 7-2m2-2 2 5 2-7m0-14 1-3m-16 7-3-1" stroke="#E8752C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="520" y="372" fill="#A17756" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing=".6">THEN TAKE</text>
+    <text x="520" y="387" fill="#302B27" font-family="Arial, sans-serif" font-size="10" font-weight="700">The next step</text>
+  </g>
+
+  <path d="M556 148c15 7 24 20 24 35" stroke="#F5822C" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 6"/>
+  <path d="m575 180 5 5 5-5" stroke="#F5822C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="579" cy="199" r="3" fill="#F5822C"/>
+</svg>

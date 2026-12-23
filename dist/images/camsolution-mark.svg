@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" fill="none">
+  <title>CamSolution brand mark</title>
+  <rect x="4" y="4" width="72" height="72" rx="22" fill="#FFF0E1" stroke="#F5822C" stroke-width="2"/>
+  <path d="M49 24a21 21 0 1 0 0 32" stroke="#F5822C" stroke-width="6" stroke-linecap="round"/>
+  <path d="M48 40h11" stroke="#F5822C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="61" cy="40" r="5" fill="#F5822C" stroke="#FFF8EF" stroke-width="3"/>
+  <circle cx="54" cy="22" r="2" fill="#C8672E"/>
+</svg>

@@ -1,70 +1,56 @@
 <script setup lang="ts">
-interface CaseStudy {
-  tag: string
-  name: string
-  description: string
-  gradientFrom: string
-  gradientTo: string
-}
+import { projects } from '../data/projects'
+import { vReveal } from '../directives/reveal'
 
-const studies: CaseStudy[] = [
-  {
-    tag: 'Premium Software Development Portfolio',
-    name: 'Sparrow Wealth Management',
-    description:
-      'Real-time trading platform handling $2B in daily transactions with millisecond precision.',
-    gradientFrom: 'from-blue-500/20',
-    gradientTo: 'to-cyan-400/10',
-  },
-  {
-    tag: 'Logistics & Route Intelligence',
-    name: 'Devinatrix AI',
-    description:
-      'Autonomous logistics engine that reduced delivery costs by 34% for Chicago logistics operations.',
-    gradientFrom: 'from-violet-500/20',
-    gradientTo: 'to-fuchsia-400/10',
-  },
-]
+const emit = defineEmits<{ openProject: [slug: string] }>()
 </script>
 
 <template>
-  <section id="portfolio" class="mx-auto max-w-7xl px-6 py-20">
-    <div class="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
-      <div>
-        <p class="eyebrow">Case Studies</p>
-        <h2 class="mt-3 text-3xl font-bold text-white sm:text-4xl">Precision at Scale</h2>
-        <p class="mt-4 max-w-xl text-slate-400">
-          Explore how we've helped category-leading companies build mission-critical software
-          systems.
+  <section id="portfolio" class="work-section section-pad">
+    <div class="section-wrap">
+      <div v-reveal class="work-head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2 class="section-title display-serif">Useful by design.</h2>
+        </div>
+        <p class="section-lead">
+          A selection of web applications, design concepts, and academic projects. Each
+          illustration is a project-specific thumbnail, not a product screenshot.
         </p>
       </div>
-      <a href="#portfolio" class="flex shrink-0 items-center gap-1 text-sm font-semibold text-accent-blue hover:text-blue-400">
-        View All Projects
-        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-        </svg>
-      </a>
-    </div>
 
-    <div class="mt-10 grid gap-6 md:grid-cols-2">
-      <article v-for="study in studies" :key="study.name" class="card overflow-hidden">
-        <div
-          class="flex h-48 items-center justify-center bg-gradient-to-br px-8"
-          :class="[study.gradientFrom, study.gradientTo]"
+      <div class="work-grid">
+        <article
+          v-for="(project, index) in projects"
+          :key="project.slug"
+          v-reveal="index * 80"
+          class="work-card"
         >
-          <p class="text-center text-xs font-semibold uppercase tracking-widest text-white/50">
-            {{ study.tag }}
-          </p>
-        </div>
-        <div class="p-6">
-          <h3 class="text-lg font-bold text-white">{{ study.name }}</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">{{ study.description }}</p>
-          <div class="mt-5 flex gap-3">
-            <a href="#" class="btn-outline !px-4 !py-2 text-xs">Live Preview</a>
-            <a href="#" class="text-xs font-semibold text-accent-blue hover:text-blue-400 self-center">Case Study →</a>
+          <div class="work-visual">
+            <span class="project-year">{{ project.year }}</span>
+            <img class="work-sticker" :src="project.image" :alt="project.imageAlt" width="240" height="200" />
           </div>
-        </div>
-      </article>
+          <div class="work-copy">
+            <p class="work-meta">{{ project.role }}</p>
+            <h3>
+              <a
+                :href="`?project=${project.slug}`"
+                @click.prevent="emit('openProject', project.slug)"
+              >{{ project.title }}</a>
+            </h3>
+            <p class="project-summary">{{ project.summary }}</p>
+            <div class="work-card-actions">
+              <a
+                class="work-link btn-outline"
+                :href="`?project=${project.slug}`"
+                @click.prevent="emit('openProject', project.slug)"
+              >
+                View details <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 </template>

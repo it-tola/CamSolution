@@ -1,32 +1,33 @@
-<script setup lang="ts"></script>
-
 <template>
-  <section class="mx-auto max-w-5xl px-6 pb-20 pt-20 text-center sm:pt-28">
-    <h1 class="text-4xl font-extrabold leading-[1.1] text-white sm:text-6xl">
-      Transforming Ideas Into
-      <span class="gradient-text">Powerful Digital</span>
-      Products
-    </h1>
+  <section class="hero-shell">
+    <div class="section-wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Independent software studio</p>
+        <h1 class="display-serif">
+          Thoughtful software.<br />
+          <em>Built around you.</em>
+        </h1>
+        <p>
+          We design and build digital products for teams who have outgrown off-the-shelf tools —
+          with a clear scope and regular progress you can review.
+        </p>
+        <div class="hero-actions">
+          <a href="#start" class="btn-primary">Discuss a project <span aria-hidden="true">↗</span></a>
+          <a href="#portfolio" class="btn-outline">View selected work</a>
+        </div>
+        <div class="hero-note">Based in Phnom Penh · Available for remote projects</div>
+      </div>
 
-    <p class="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
-      camSolution is a precision-engineered development platform for visionary founders. We
-      architect high-performance software that defines the future of digital transformation.
-    </p>
-
-    <div class="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-      <a href="#start" class="btn-primary w-full sm:w-auto">Start Your Project</a>
-      <a href="#consult" class="btn-outline w-full sm:w-auto">Book Free Consultation</a>
-    </div>
-
-    <div class="mt-14 flex items-center justify-center gap-3">
-      <div class="flex -space-x-3">
-        <div
-          v-for="n in 4"
-          :key="n"
-          class="h-8 w-8 rounded-full border-2 border-base-900 bg-gradient-to-br from-accent-blue to-accent-violet"
+      <div class="hero-visual">
+        <img
+          class="hero-illustration"
+          src="/images/startup-product-journey.svg"
+          alt="Illustration of a product journey from an early idea through design and development to launch"
+          width="640"
+          height="500"
+          fetchpriority="high"
         />
       </div>
-      <span class="text-sm text-slate-500">Trusted by 500+ industry leaders</span>
     </div>
   </section>
 </template>

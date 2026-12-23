@@ -1,19 +1,19 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import { vReveal } from '../directives/reveal'
+</script>
 
 <template>
-  <section class="mx-auto max-w-5xl px-6 pb-20">
-    <div class="card relative overflow-hidden px-6 py-16 text-center sm:px-16">
-      <div class="pointer-events-none absolute inset-0 bg-gradient-to-br from-accent-blue/10 via-transparent to-accent-violet/10" />
-      <h2 class="relative text-3xl font-bold text-white sm:text-4xl">
-        Let's Build Your Next Big Idea Together
-      </h2>
-      <p class="relative mx-auto mt-4 max-w-xl text-slate-400">
-        Ready to transform your vision into a world-class digital product? Join 500+ successful
-        companies that trust CamSolution.
-      </p>
-      <div class="relative mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <a href="#demo" class="btn-primary w-full sm:w-auto">Schedule a Demo</a>
-        <a href="#process" class="btn-outline w-full sm:w-auto">View Our Process</a>
+  <section id="start" class="cta-section">
+    <div v-reveal class="section-wrap cta-inner">
+      <div>
+        <p class="eyebrow">Have something in mind?</p>
+        <h2 class="display-serif">Let’s make the next step clear.</h2>
+      </div>
+      <div>
+        <p>Send a short note about your project. We’ll reply personally and work out whether we’re a good fit.</p>
+        <a href="mailto:tola.dev001@gmail.com?subject=Let's%20talk%20about%20a%20project" class="btn-primary">
+          Start a conversation <span aria-hidden="true">↗</span>
+        </a>
       </div>
     </div>
   </section>

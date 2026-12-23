@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="200" viewBox="0 0 240 200" fill="none">
+  <title>Student management sticker</title>
+  <desc>A sticker-style book and student profile with an attendance check.</desc>
+  <path d="M55 64c8-24 32-35 55-25 18-18 47-13 58 8 20 0 36 17 35 37 15 18 9 44-12 54-5 24-31 37-53 25-18 16-47 11-57-10-23 2-41-17-37-39-19-12-22-37-5-51 4-3 10-6 16-7Z" fill="#fff" stroke="#fff" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M55 64c8-24 32-35 55-25 18-18 47-13 58 8 20 0 36 17 35 37 15 18 9 44-12 54-5 24-31 37-53 25-18 16-47 11-57-10-23 2-41-17-37-39-19-12-22-37-5-51 4-3 10-6 16-7Z" stroke="#D8B79E" stroke-width="2"/>
+  <g transform="rotate(-4 120 101)">
+    <circle cx="120" cy="74" r="22" fill="#F4C982" stroke="#fff" stroke-width="8"/>
+    <path d="M83 125c3-20 16-31 37-31s34 11 37 31" fill="#F5822C" stroke="#fff" stroke-width="9" stroke-linecap="round"/>
+    <path d="M70 135c16-11 33-11 50 0 16-11 33-11 50 0v17c-17-10-34-10-50 0-17-10-34-10-50 0v-17Z" fill="#FFF8EF" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M120 135v17m-36-12c10-4 20-3 29 2m22-2c7-4 16-4 25-1" stroke="#D99565" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="168" cy="113" r="15" fill="#8BA77B" stroke="#fff" stroke-width="6"/>
+    <path d="m161 113 5 5 9-10" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path d="m62 51 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#F5822C" stroke="#fff" stroke-width="3"/>
+</svg>

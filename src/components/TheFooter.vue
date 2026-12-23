@@ -1,69 +1,44 @@
 <script setup lang="ts">
-interface FooterColumn {
-  title: string
-  links: string[]
-}
-
-const columns: FooterColumn[] = [
-  {
-    title: 'Services',
-    links: ['Custom Software', 'AI & ML Ops', 'Cloud Architecture', 'Mobile Engineering'],
-  },
-  {
-    title: 'Resources',
-    links: ['Case Studies', 'Documentation', 'Tech Blog', 'Newsletter'],
-  },
-  {
-    title: 'Company',
-    links: ['About Us', 'Careers', 'Privacy Policy', 'Terms of Service'],
-  },
-]
+const props = defineProps<{ projectPage?: boolean }>()
+const year = new Date().getFullYear()
+const footerHref = (href: string) => props.projectPage ? `/${href}` : href
 </script>
 
 <template>
-  <footer class="border-t border-white/[0.06] px-6 pb-8 pt-16">
-    <div class="mx-auto grid max-w-7xl gap-12 sm:grid-cols-2 lg:grid-cols-5">
-      <div class="lg:col-span-2">
-        <a href="#" class="text-sm font-extrabold tracking-widest text-white">
-          Cam<span class="text-accent-blue">Solution</span>
+  <footer class="site-footer">
+    <div class="section-wrap footer-main">
+      <div class="footer-intro">
+        <a :href="footerHref('#top')" class="brand" aria-label="CamSolution home">
+          <img class="brand-mark" src="/images/camsolution-mark.svg" alt="" aria-hidden="true" width="40" height="40" />
+          <span class="brand-name">CamSolution</span>
         </a>
-        <p class="mt-4 max-w-xs text-sm leading-relaxed text-slate-500">
-          Architects of the next generation of digital transformation with clinical precision and
-          visionary engineering.
-        </p>
-        <div class="mt-6 flex gap-3">
-          <a
-            v-for="n in 3"
-            :key="n"
-            href="#"
-            class="flex h-8 w-8 items-center justify-center rounded-full border border-white/10 text-slate-500 transition hover:border-white/30 hover:text-white"
-          >
-            <span class="h-2 w-2 rounded-full bg-current" />
+        <p>Thoughtful digital products, built with clarity from first idea to launch.</p>
+        <span class="footer-location">
+          <span class="footer-location-dot" aria-hidden="true"></span>
+          Phnom Penh, Cambodia · Remote projects
+        </span>
+      </div>
+      <nav aria-label="Footer navigation">
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a :href="footerHref('#services')">Services</a></li>
+          <li><a :href="footerHref('#portfolio')">Selected work</a></li>
+          <li><a :href="footerHref('#process')">Our approach</a></li>
+        </ul>
+      </nav>
+      <div id="contact" class="footer-contact">
+        <h3>Start a conversation</h3>
+        <div class="footer-links">
+          <a class="footer-email" href="mailto:tola.dev001@gmail.com">
+            tola.dev001@gmail.com <span aria-hidden="true">↗</span>
           </a>
+          <a href="tel:+855887991349">+855 887 991 349</a>
         </div>
       </div>
-
-      <div v-for="col in columns" :key="col.title">
-        <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-500">{{ col.title }}</h4>
-        <ul class="mt-4 space-y-3">
-          <li v-for="link in col.links" :key="link">
-            <a href="#" class="text-sm text-slate-400 hover:text-white">{{ link }}</a>
-          </li>
-        </ul>
-      </div>
-
-      <div id="contact">
-        <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-500">Contact</h4>
-        <ul class="mt-4 space-y-3 text-sm text-slate-400">
-          <li>Tola Nam</li>
-          <li>+855 887991349</li>
-          <li>tola.dev001@gmail.com</li>
-        </ul>
-      </div>
     </div>
-
-    <div class="mx-auto mt-14 max-w-7xl border-t border-white/[0.06] pt-6 text-center text-xs text-slate-600">
-      © 2026 CamSolution. Precision-engineered for the future of software.
+    <div class="section-wrap footer-bottom">
+      <span>© {{ year }} CamSolution</span>
+      <a :href="footerHref('#top')">Back to top <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 </template>

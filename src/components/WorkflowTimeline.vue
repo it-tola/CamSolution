@@ -1,69 +1,41 @@
 <script setup lang="ts">
+import UiIcon from './UiIcon.vue'
+import type { IconName } from '../types/icon'
+import { vReveal } from '../directives/reveal'
+
 interface Step {
   number: string
   title: string
   description: string
-  color: string
+  icon: IconName
 }
 
 const steps: Step[] = [
-  {
-    number: '01',
-    title: 'Discovery',
-    description:
-      'In-depth technical feasibility, requirement gathering, and market analysis to lay a rock-solid foundation.',
-    color: 'bg-accent-blue',
-  },
-  {
-    number: '02',
-    title: 'Architecture',
-    description:
-      'High-fidelity UI/UX prototyping and system architecture design focused on long-term scalability.',
-    color: 'bg-cyan-400',
-  },
-  {
-    number: '03',
-    title: 'Development',
-    description:
-      'Agile engineering cycles with continuous delivery, rigorous testing, and code review.',
-    color: 'bg-accent-violet',
-  },
-  {
-    number: '04',
-    title: 'Deployment',
-    description:
-      'Global rollout via edge networks with 24/7 monitoring and performance optimization.',
-    color: 'bg-fuchsia-400',
-  },
+  { number: '01', title: 'Listen & define', description: 'Understand the business, the people using the product, and the problem worth solving.', icon: 'chat' },
+  { number: '02', title: 'Plan & design', description: 'Set a realistic first-release scope and review the important flows before building.', icon: 'layers' },
+  { number: '03', title: 'Build in steps', description: 'Ship working increments, get feedback, and keep priorities visible as we go.', icon: 'code' },
+  { number: '04', title: 'Launch & support', description: 'Prepare the release, hand over clearly, and agree what support makes sense next.', icon: 'rocket' },
 ]
 </script>
 
 <template>
-  <section class="mx-auto max-w-4xl px-6 py-20">
-    <div class="text-center">
-      <h2 class="text-3xl font-bold text-white sm:text-4xl">Engineered Workflow</h2>
-      <p class="mt-3 text-slate-400">A streamlined approach to transforming vision into reality.</p>
+  <section id="process" class="process-section section-pad">
+    <div class="section-wrap">
+      <header v-reveal>
+        <p class="eyebrow">A considered process</p>
+        <h2 class="section-title display-serif">No black box. No big reveal.</h2>
+        <p class="section-lead">A straightforward path from first conversation to a product people can use.</p>
+      </header>
+      <div class="process-list">
+        <article v-for="(step, index) in steps" :key="step.number" v-reveal="index * 75" class="process-step">
+          <div class="process-step-top">
+            <span>{{ step.number }}</span>
+            <span class="icon-badge"><UiIcon :name="step.icon" /></span>
+          </div>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.description }}</p>
+        </article>
+      </div>
     </div>
-
-    <ol class="relative mt-16">
-      <div class="absolute left-1/2 top-0 hidden h-full w-px -translate-x-1/2 bg-white/[0.08] sm:block" />
-
-      <li
-        v-for="(step, i) in steps"
-        :key="step.number"
-        class="relative mb-12 flex flex-col items-center gap-4 last:mb-0 sm:flex-row sm:gap-8"
-        :class="i % 2 === 1 ? 'sm:flex-row-reverse' : ''"
-      >
-        <div class="w-full text-center sm:w-1/2" :class="i % 2 === 1 ? 'sm:text-left' : 'sm:text-right'">
-          <p class="text-xs font-semibold tracking-widest text-slate-600">{{ step.number }}</p>
-          <h3 class="mt-1 text-lg font-bold text-white">{{ step.title }}</h3>
-          <p class="mt-2 text-sm leading-relaxed text-slate-400">{{ step.description }}</p>
-        </div>
-
-        <div class="relative z-10 h-4 w-4 shrink-0 rounded-full ring-4 ring-base-900" :class="step.color" />
-
-        <div class="hidden w-1/2 sm:block" />
-      </li>
-    </ol>
   </section>
 </template>
